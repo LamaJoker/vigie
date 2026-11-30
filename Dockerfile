@@ -11,7 +11,7 @@
 # ------------------------------------------------------------------------- uv
 # Image officielle de uv, dont on ne prend que le programme. Même version que
 # required-version dans pyproject.toml.
-FROM ghcr.io/astral-sh/uv:0.13.8@sha256:5cc1805e2426484abca4ad46ea783bab281fdb225fd82d8ce6d66a81254bac85 AS uv
+FROM ghcr.io/astral-sh/uv:0.13.10@sha256:a3ea1357342c1a4bf9a0c53a3deb1b55379aefa037338d8113d5771efa01774f AS uv
 
 # ---------------------------------------------------------------- construction
 FROM python:3.14-slim@sha256:9aaa474097d094040649f2162a627c0049b408f52138d980916788d80f04802f AS construction
